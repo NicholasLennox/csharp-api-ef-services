@@ -1,0 +1,37 @@
+@MoviesAPI_HostAddress = http://localhost:5125
+
+GET {{MoviesAPI_HostAddress}}/api/movies
+Accept: application/json
+
+###
+
+GET {{MoviesAPI_HostAddress}}/api/movies/1
+Accept: application/json
+
+###
+
+GET {{MoviesAPI_HostAddress}}/api/movies/99
+Accept: application/json
+
+###
+
+GET {{MoviesAPI_HostAddress}}/api/movies/hello
+Accept: application/json
+
+###
+
+GET {{MoviesAPI_HostAddress}}/api/movies/-1
+Accept: application/json
+
+###
+
+POST {{MoviesAPI_HostAddress}}/api/movies
+Accept: application/json
+Content-Type: application/json
+
+{
+    "title": "My First Movie",
+    "genre": "Horror",
+    "director": "Nicholas"
+}
+###
